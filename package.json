@@ -1,0 +1,36 @@
+{
+  "name": "cavallo-voicebot",
+  "version": "1.0.0",
+  "description": "AI Voice Bot for Asterisk PBX via ARI + AudioSocket",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@deepgram/sdk": "^3.9.0",
+    "@google/generative-ai": "^0.24.0",
+    "@ipcom/asterisk-ari": "^0.0.165",
+    "dotenv": "^16.4.0",
+    "openai": "^4.77.0",
+    "pino": "^9.6.0",
+    "uuid": "^10.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/uuid": "^10.0.0",
+    "@types/ws": "^8.5.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
